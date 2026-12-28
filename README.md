@@ -7,4 +7,4 @@ Dépôt de configuration centralisée du projet [VulnTrack](https://github.com/R
 - `DiscoveryService.properties` : configuration d'Eureka
 - `ProxyService.properties` : port et routage automatique de l'API Gateway
 
-Ce dépôt est intégré au projet principal comme sous-module : `git clone --recurse-submodules https://github.com/RadhwenT/vulntrack.git`.
+Ce dépôt est intégré au projet principal comme sous-module. Pour lancer l'application, suivre les commandes du [README de VulnTrack](https://github.com/RadhwenT/vulntrack#readme).
